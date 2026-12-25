@@ -304,9 +304,12 @@ Core endpoints exposed by the current backend:
 - `POST /api/v1/campaigns/{id}/preview-step/` (manager/admin; saved email step with optional sample lead)
 - `POST /api/v1/campaigns/{id}/test-send/` (manager/admin; sends only to the caller's verified email)
 - `POST /api/v1/campaigns/{id}/launch/`
-- `GET/POST/PATCH/DELETE /api/v1/email-templates/`
-- `GET/POST/PATCH/DELETE /api/v1/tags/`
-- `GET/POST/PATCH/DELETE /api/v1/blocked-domains/`
+- `GET/POST /api/v1/email-templates/`
+- `GET/PATCH/DELETE /api/v1/email-templates/{id}/`
+- `GET/POST /api/v1/tags/`
+- `GET/PATCH/DELETE /api/v1/tags/{id}/`
+- `GET/POST /api/v1/blocked-domains/`
+- `GET/PATCH/DELETE /api/v1/blocked-domains/{id}/`
 - `/api/v1/opens/track/` (email open tracking)
 - `POST /api/v1/cron/tick/` (scheduler trigger for hosts without a Celery worker; needs `X-Cron-Secret`)
 - `GET /api/v1/analytics/dashboard/`
